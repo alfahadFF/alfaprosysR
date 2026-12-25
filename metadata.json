@@ -1,0 +1,6 @@
+{
+  "name": "alfaprosys — عالم الفواكه",
+  "description": "نظام إدارة مطعم ونقطة بيع محلي أولاً (عالم الفواكه) مع قاعدة بيانات SQLite موحدة ومحرك طباعة صامتة شامل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

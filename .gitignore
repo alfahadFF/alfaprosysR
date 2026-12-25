@@ -1,0 +1,7 @@
+runtime/
+node_modules/
+.env
+data/
+dev-dist/
+.aistudio/
+*.log
